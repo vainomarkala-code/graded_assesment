@@ -1,0 +1,128 @@
+body {
+  background-color: rgb(235, 230, 228);
+  margin-top: 3rem;
+  margin-bottom: 3rem;
+  margin-left: 5%;
+  margin-right: 5%;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+h1 {
+  font-size: 3rem;
+}
+
+p {
+  font-size: 1.2rem;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+header > img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+nav ul {
+  list-style: none;
+  text-align: center;
+  background-color: rgba(184, 176, 176, 0.699);
+  padding: 20px;
+
+  border-radius: 20px;
+}
+
+nav li {
+  display: inline-block;
+}
+
+nav li a {
+  text-decoration: none;
+  color: white;
+  padding: 20px;
+}
+
+nav li a:hover {
+  background-color: rgb(150, 142, 142);
+}
+
+section {
+  display: flex;
+}
+
+section:first-child {
+  background-image: url(/images/greg-trowman-jsuWg7IXx1k-unsplash.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  background-size: cover;
+  border-radius: 20px;
+  margin-bottom: 100px;
+}
+
+section:first-child p {
+  color: white;
+  background-color: rgba(196, 97, 52, 0.664);
+}
+
+section:first-child h1 {
+  color: white;
+}
+
+.info #first {
+  background-image: url(/images/daniel-PnDr2j28gXA-unsplash.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: initial;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.info #second {
+  background-image: url(/images/lola-azizada-I3y-aJ4DWng-unsplash.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: initial;
+  border-radius: 20px;
+  text-align: center;
+}
+.info #third {
+  background-image: url(/images/behnam-norouzi-PDVwLzOxKQE-unsplash.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: initial;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.info p,
+h2 {
+  background-color: rgba(196, 97, 52, 0.664);
+  margin: 20px;
+  padding: 20px;
+  color: white;
+  border-radius: 20px;
+}
+
+article {
+  flex: 1;
+  margin: 20px;
+  background-image: url();
+}
+
+footer {
+  display: flex;
+}
+
+footer div {
+  flex: 1;
+}
+
+footer div p {
+  float: right;
+}
